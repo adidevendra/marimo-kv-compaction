@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
+
+# marimo
+__marimo__/
+
+# Claude local config
+.claude/
+
+# your internal notes
+CLAUDE.md
